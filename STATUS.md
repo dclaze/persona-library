@@ -14,6 +14,8 @@ Interactive site: https://dclaze.github.io/persona-library/
   fictional prediction control and repository link were exercised in a browser.
 - The release snapshot passed 24 local tests and GitHub Actions run 48610006982;
   Pages deployment run 48610058096 succeeded for commit `2de0b1d`.
+- The superseded repository is private; anonymous checks returned 404 for it
+  and for the previously cached historical source file.
 - The README now introduces the persona library, its source files, contribution
   path and input/output pipeline. `research/08-end-to-end-pipeline.md` explains
   the steps, fictional examples, evaluation and a proposed hosting architecture.
@@ -52,8 +54,9 @@ Interactive site: https://dclaze.github.io/persona-library/
 ## Remaining work
 
 There is no verified human participant dataset, no persona-fidelity claim, no
-large-scale crawler, retrieval system or live browser agent. The next research
-milestone is a narrow, consented human study with a preregistered protocol,
+large-scale crawler, retrieval system or live browser agent. A searchable persona
+registry and per-persona adapter switching are ideas, not implemented features.
+A consented human study is future work and would need a preregistered protocol,
 independent participants, locked test data, simple baselines and replication.
 A sample of the Mind2Web training data lacked participant IDs, so it cannot
 establish person-separated fidelity without additional provenance.
