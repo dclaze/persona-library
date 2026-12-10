@@ -8,6 +8,12 @@ Interactive site: https://dclaze.github.io/persona-library/
 
 ## Current evidence
 
+- The public Persona Library release is a clean snapshot with a separate history.
+  Its published archive was checked for personal and provider-specific terms; its
+  model adapter has no embedded safetensors metadata. The site rendered and its
+  fictional prediction control and repository link were exercised in a browser.
+- The release snapshot passed 24 local tests and GitHub Actions run 48610006982;
+  Pages deployment run 48610058096 succeeded for commit `2de0b1d`.
 - The README now introduces the persona library, its source files, contribution
   path and input/output pipeline. `research/08-end-to-end-pipeline.md` explains
   the steps, fictional examples, evaluation and a proposed hosting architecture.
