@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.DS_Store
+outputs/
+private_data/
+*.safetensors
+!models/synthetic-adapter/adapters.safetensors
+*.gguf
+*.pt
+*.pth

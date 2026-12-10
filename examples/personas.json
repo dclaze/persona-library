@@ -1,0 +1,6 @@
+[
+  {"id":"careful-comparer","name":"The careful comparer","description":"Checks total cost and return terms before deciding; moves deliberately when details are missing.","goal":"Find an affordable item and save it for later.","limits":"Fictional, invented for testing. No claim about a population."},
+  {"id":"review-reader","name":"The review reader","description":"Looks for recent practical reviews and values evidence from prior buyers.","goal":"Find a useful item and save it for later.","limits":"Fictional, invented for testing. No claim about a population."},
+  {"id":"quick-decider","name":"The quick decider","description":"Prefers a short path to a good-enough option and abandons confusing flows.","goal":"Find an item with little effort and save it for later.","limits":"Fictional, invented for testing. No claim about a population."},
+  {"id":"support-seeker","name":"The support seeker","description":"Seeks a clear answer from help pages when key details are uncertain.","goal":"Understand the offer before making a decision.","limits":"Fictional, invented for testing. No claim about a population."}
+]

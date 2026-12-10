@@ -1,0 +1,798 @@
+{
+  "personas": [
+    {
+      "id": "careful-comparer",
+      "name": "The careful comparer",
+      "description": "Checks total cost and return terms before deciding; moves deliberately when details are missing.",
+      "goal": "Find an affordable item and save it for later.",
+      "limits": "Fictional, invented for testing. No claim about a population."
+    },
+    {
+      "id": "review-reader",
+      "name": "The review reader",
+      "description": "Looks for recent practical reviews and values evidence from prior buyers.",
+      "goal": "Find a useful item and save it for later.",
+      "limits": "Fictional, invented for testing. No claim about a population."
+    },
+    {
+      "id": "quick-decider",
+      "name": "The quick decider",
+      "description": "Prefers a short path to a good-enough option and abandons confusing flows.",
+      "goal": "Find an item with little effort and save it for later.",
+      "limits": "Fictional, invented for testing. No claim about a population."
+    },
+    {
+      "id": "support-seeker",
+      "name": "The support seeker",
+      "description": "Seeks a clear answer from help pages when key details are uncertain.",
+      "goal": "Understand the offer before making a decision.",
+      "limits": "Fictional, invented for testing. No claim about a population."
+    }
+  ],
+  "events": [
+    {
+      "event_id": "fictional-1-train-1-browse",
+      "participant_id": "fictional-1-train-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-train-1-decision",
+      "participant_id": "fictional-1-train-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-train-2-browse",
+      "participant_id": "fictional-1-train-2",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-train-2-decision",
+      "participant_id": "fictional-1-train-2",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-train-3-browse",
+      "participant_id": "fictional-1-train-3",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-train-3-decision",
+      "participant_id": "fictional-1-train-3",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-validation-1-browse",
+      "participant_id": "fictional-1-validation-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "validation",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-validation-1-decision",
+      "participant_id": "fictional-1-validation-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "validation",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-test-1-browse",
+      "participant_id": "fictional-1-test-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-test-1-decision",
+      "participant_id": "fictional-1-test-1",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-test-2-browse",
+      "participant_id": "fictional-1-test-2",
+      "persona_id": "careful-comparer",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-1-test-2-decision",
+      "participant_id": "fictional-1-test-2",
+      "persona_id": "careful-comparer",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-1-browse",
+      "participant_id": "fictional-2-train-1",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-1-decision",
+      "participant_id": "fictional-2-train-1",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-2-browse",
+      "participant_id": "fictional-2-train-2",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-2-decision",
+      "participant_id": "fictional-2-train-2",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-3-browse",
+      "participant_id": "fictional-2-train-3",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-train-3-decision",
+      "participant_id": "fictional-2-train-3",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-validation-1-browse",
+      "participant_id": "fictional-2-validation-1",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "validation",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-validation-1-decision",
+      "participant_id": "fictional-2-validation-1",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "validation",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-test-1-browse",
+      "participant_id": "fictional-2-test-1",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-test-1-decision",
+      "participant_id": "fictional-2-test-1",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-test-2-browse",
+      "participant_id": "fictional-2-test-2",
+      "persona_id": "review-reader",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "read reviews",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-2-test-2-decision",
+      "participant_id": "fictional-2-test-2",
+      "persona_id": "review-reader",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-1-browse",
+      "participant_id": "fictional-3-train-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-1-decision",
+      "participant_id": "fictional-3-train-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-2-browse",
+      "participant_id": "fictional-3-train-2",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-2-decision",
+      "participant_id": "fictional-3-train-2",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-3-browse",
+      "participant_id": "fictional-3-train-3",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-train-3-decision",
+      "participant_id": "fictional-3-train-3",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-validation-1-browse",
+      "participant_id": "fictional-3-validation-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "validation",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-validation-1-decision",
+      "participant_id": "fictional-3-validation-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "validation",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-test-1-browse",
+      "participant_id": "fictional-3-test-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-test-1-decision",
+      "participant_id": "fictional-3-test-1",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-test-2-browse",
+      "participant_id": "fictional-3-test-2",
+      "persona_id": "quick-decider",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "compare prices",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-3-test-2-decision",
+      "participant_id": "fictional-3-test-2",
+      "persona_id": "quick-decider",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "save item",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-1-browse",
+      "participant_id": "fictional-4-train-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-1-decision",
+      "participant_id": "fictional-4-train-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-2-browse",
+      "participant_id": "fictional-4-train-2",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-2-decision",
+      "participant_id": "fictional-4-train-2",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-3-browse",
+      "participant_id": "fictional-4-train-3",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "train",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-train-3-decision",
+      "participant_id": "fictional-4-train-3",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "train",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-validation-1-browse",
+      "participant_id": "fictional-4-validation-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "validation",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-validation-1-decision",
+      "participant_id": "fictional-4-validation-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "validation",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-test-1-browse",
+      "participant_id": "fictional-4-test-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-test-1-decision",
+      "participant_id": "fictional-4-test-1",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "check shipping",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-test-2-browse",
+      "participant_id": "fictional-4-test-2",
+      "persona_id": "support-seeker",
+      "scenario_id": "browse",
+      "split": "test",
+      "observation": "A fictional store shows an item. Choose what to examine first.",
+      "choices": [
+        "compare prices",
+        "read reviews",
+        "check returns"
+      ],
+      "observed_action": "check returns",
+      "evidence_kind": "synthetic"
+    },
+    {
+      "event_id": "fictional-4-test-2-decision",
+      "participant_id": "fictional-4-test-2",
+      "persona_id": "support-seeker",
+      "scenario_id": "decision",
+      "split": "test",
+      "observation": "A fictional product page offers shipping details and a save button.",
+      "choices": [
+        "check shipping",
+        "save item",
+        "leave site"
+      ],
+      "observed_action": "leave site",
+      "evidence_kind": "synthetic"
+    }
+  ],
+  "reports": [
+    {
+      "label": "Uniform baseline",
+      "accuracy": 0.4375,
+      "log_loss": 1.0986122886681096,
+      "brier": 0.6666666666666666,
+      "participants": 8,
+      "events": 16
+    },
+    {
+      "label": "Pooled frequency",
+      "accuracy": 0.4375,
+      "log_loss": 1.0236633833467097,
+      "brier": 0.6166666666666668,
+      "participants": 8,
+      "events": 16
+    },
+    {
+      "label": "Persona frequency",
+      "accuracy": 0.9375,
+      "log_loss": 0.49210850567815767,
+      "brier": 0.22916666666666669,
+      "participants": 8,
+      "events": 16
+    },
+    {
+      "label": "Qwen3 1.7B (local)",
+      "accuracy": 0.5625,
+      "log_loss": 3.9333624546223667,
+      "brier": 0.9385399909394013,
+      "participants": 8,
+      "events": 16
+    },
+    {
+      "label": "Qwen3 + 10-step LoRA",
+      "accuracy": 0.6875,
+      "log_loss": 1.1064078270232496,
+      "brier": 0.5019766683413656,
+      "participants": 8,
+      "events": 16
+    }
+  ],
+  "dataset_sha256": "eada57ca47f022d4132039fce4cf8daa4b61cce3fe2e2dc86f0c78bc750a6e45",
+  "notice": "All example people and observations are invented. Scores do not measure human fidelity."
+}

@@ -1,0 +1,16 @@
+{"event_id": "fictional-1-test-1-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-1-test-1-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-1-test-2-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-1-test-2-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-2-test-1-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-2-test-1-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-2-test-2-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-2-test-2-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-3-test-1-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-3-test-1-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-3-test-2-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-3-test-2-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-4-test-1-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-4-test-1-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
+{"event_id": "fictional-4-test-2-browse", "probabilities": {"compare prices": 0.3333333333333333, "read reviews": 0.3333333333333333, "check returns": 0.3333333333333333}}
+{"event_id": "fictional-4-test-2-decision", "probabilities": {"check shipping": 0.3333333333333333, "save item": 0.3333333333333333, "leave site": 0.3333333333333333}}
